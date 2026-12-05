@@ -15,8 +15,8 @@
 
         <!-- Sonar specific properties -->
         <!-- SonarQube Cloud: paste your own values from the "Analyze with GitHub Actions" page -->
-        <sonar.organization>YOUR_SONAR_ORGANIZATION</sonar.organization>
-        <sonar.projectKey>YOUR_SONAR_PROJECT_KEY</sonar.projectKey>
+        <sonar.organization>lukehowell1112</sonar.organization>
+        <sonar.projectKey>lukehowell1112_sonar_tutorial</sonar.projectKey>
         <sonar.host.url>https://sonarcloud.io</sonar.host.url>
         <!-- Tells Sonar to exclude these directories for analysis -->
         <sonar.exclusions>target/**/*</sonar.exclusions>
